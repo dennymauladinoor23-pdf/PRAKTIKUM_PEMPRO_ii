@@ -23,11 +23,13 @@ public class Main {
         if (choice == 1) {
             Cat cat = new Cat(breed, name, furColor);
             cat.displayCatDetails();
-        } else {
+        } else if (choice == 2) {
             System.out.print("Kemampuan : ");
             String[] abilities = input.nextLine().split(",");
             Dog dog = new Dog(name, breed, furColor, abilities);
             dog.displayDogDetails();
+        } else {
+            System.out.println("ngetik apa wok");
         }
     }
 }
